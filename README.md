@@ -1,5 +1,5 @@
-# -microsoft-stealing-high-ip
-Ongoing chat of Microsoft Copilot stealing Nicholas Reid Angell's novel findings
+# microsoft-stealing-high-ip
+Ongoing chat and incidents of Microsoft Copilot stealing Nicholas Reid Angell's novel findings.
 
 ## Files
 
